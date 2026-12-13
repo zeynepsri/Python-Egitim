@@ -1,16 +1,17 @@
-<div align="center">
+```
+        .-----------.
+        |  O     O  |      Selam! Ben Pito.
+        |     ^     |      Python'u birlikte öğreneceğiz.
+        |  '-----'  |      Ama sıkıcı yoldan değil...
+        '-----+-----'
+         .----+----.
+       --|  P  Y   |--
+         '-+-----+-'
+           |     |
+          _|     |_
+```
 
-```
-        ┌───────────┐
-        │  ◉     ◉  │
-        │     ▽     │     Selam! Ben Pito.
-        │  ╰─────╯  │     Python'u birlikte öğreneceğiz.
-        └─────┬─────┘     Ama sıkıcı yoldan değil...
-         ┌────┴────┐
-       ──┤  P Y 🐍 ├──
-         └─┬─────┬─┘
-           ┴     ┴
-```
+<div align="center">
 
 # 🤖 Pito ile Python
 ### 20 Dünyada Sıfırdan İleri Seviyeye

@@ -11,10 +11,10 @@ Bir depoda, tozlu bir kutunun içinde küçük bir robot duruyor. Fişini takıy
 
 ```
    *bzzzt*  ...  *bip*
-   ┌───────────┐
-   │  ◉     ◉  │
-   │     ▽     │
-   └───────────┘
+    .-----------.
+    |  O     O  |
+    |     ^     |
+    '-----------'
 ```
 
 > 🤖 **Pito:** Merhaba! Ben Pito. Aaa, sen de yenisin değil mi? Hiç sorun değil. Ben de yeni uyandım ve hiçbir şey bilmiyorum.

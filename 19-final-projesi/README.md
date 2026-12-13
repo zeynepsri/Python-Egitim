@@ -10,14 +10,14 @@
 Pito, ilk dünyada fişi takılan o tozlu robottan çok farklı artık.
 
 ```
-   🎓
-   ┌───────────┐
-   │  ◉     ◉  │     Taşındım, bakkalda çalıştım, Kapalıçarşı'da kayboldum,
-   │     ▽     │     spor salonunda terledim, döner kestim, uçak uçurdum,
-   └─────┬─────┘     dedektif oldum, postanede staj yaptım...
-    ┌────┴────┐
-    │  P Y 🐍 │     ...ve bütün maaşımı harcadım. 😅
-    └─────────┘
+      ___________
+     |           |      Taşındım, bakkalda çalıştım, Kapalıçarşı'da kayboldum,
+     |  O     O  |      spor salonunda terledim, döner kestim, uçak uçurdum,
+     |     ^     |      dedektif oldum, postanede staj yaptım...
+     '-----+-----'
+      .----+----.       ...ve bütün maaşımı harcadım. :)
+      |  P  Y   |
+      '---------'
 ```
 
 > 🤖 **Pito:** Ay sonu geldi ve param bitti. Neye harcadığımı bilmiyorum. Dönerciye mi? Kitaplara mı? Araç kiralamaya mı?
@@ -171,20 +171,20 @@ Bu proje, GitHub profilinde gösterebileceğin gerçek bir proje. Geliştirmek i
 
 ---
 
-<div align="center">
+```
+        _______
+       /_______\__      TEBRİKLER!
+      ___________ \
+     |  ^     ^  |      20 dünyayı geçtin.
+     |   \___/   |      Artık sen de bir Python'cusun.
+     '-----+-----'
+      .----+----.       Bir sonraki dünyayı sen yaz.
+    --|  P  Y   |--
+      '-+-----+-'
+        |     |
+```
 
-```
-   🎓🎉
-   ┌───────────┐
-   │  ◕     ◕  │
-   │     ▽     │     TEBRİKLER!
-   │  ╰─────╯  │
-   └─────┬─────┘     20 dünyayı geçtin.
-    ┌────┴────┐      Artık sen de bir Python'cusun. 🐍
-    │  P Y 🐍 │
-    └─┬─────┬─┘      Bir sonraki dünyayı sen yaz. 🌍
-      ┴     ┴
-```
+<div align="center">
 
 **Pito'dan son söz:** *Kod yazmak bir kere öğrenilip biten bir şey değil. Her gün biraz yaz. Takıldığında hata mesajını oku, alttan yukarı. Ve en önemlisi: bozmaktan korkma.* 🤖💙
 
