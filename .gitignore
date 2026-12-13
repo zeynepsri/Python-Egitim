@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Projelerin oluşturduğu veri dosyaları
+gunluk.json
+gunluk.bozuk.json
+gunluk_kitapcik.txt
+filo.json
+gorevler.json
+harcamalar.json
+harcamalar.db
+ornek_kasa.log
+pito_defterleri/
